@@ -87,7 +87,9 @@ market windows: 8:30 AM Central (open) and 3:00 PM Central (close). GitHub
 Actions schedules use UTC, so four seasonal UTC triggers are selected using
 the cron expression and the current `America/Chicago` offset; only the correct
 two triggers execute the collector, even if GitHub starts a scheduled run late.
-It can also be manually dispatched. The run collects raw files,
+A fifth 23:00 UTC safety trigger runs the close collection as a daily fallback
+if an earlier market-window trigger was delayed or skipped. It can also be
+manually dispatched. The run collects raw files,
 rebuilds history, writes status, creates or updates the dated GitHub Issue,
 commits the generated data, and deploys the `site/` directory to GitHub Pages.
 

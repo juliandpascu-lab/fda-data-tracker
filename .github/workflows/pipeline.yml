@@ -2,13 +2,13 @@ name: Market Data Tracker
 
 on:
   schedule:
-    # GitHub cron is UTC. These four triggers cover both CST and CDT; the
-    # guard below runs only the two that are currently 8:30 AM and 3:00 PM
-    # in America/Chicago.
+    # GitHub cron is UTC. Four seasonal triggers cover the Central open/close
+    # windows, and 23:00 UTC is a daily safety fallback after the close.
     - cron: "30 13 * * *"
     - cron: "30 14 * * *"
     - cron: "0 20 * * *"
     - cron: "0 21 * * *"
+    - cron: "0 23 * * *"
   workflow_dispatch:
 
 permissions:
@@ -45,6 +45,10 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
             echo "window=close" >> "$GITHUB_OUTPUT"
             echo "Running close window from ${schedule} at Central offset ${offset}"
+          elif [ "$schedule" = "0 23 * * *" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "window=close" >> "$GITHUB_OUTPUT"
+            echo "Running daily safety fallback from ${schedule}"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
             echo "window=skip" >> "$GITHUB_OUTPUT"

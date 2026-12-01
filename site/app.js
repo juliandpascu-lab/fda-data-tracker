@@ -123,6 +123,31 @@
     target.innerHTML = chips ? `<div class="ticker-marquee"><div class="ticker-set">${chips}</div><div class="ticker-set" aria-hidden="true">${chips}</div></div>` : '<span class="ticker-loading">No latest quotes are available.</span>';
   }
 
+  function renderWindowBoard() {
+    const table = $("#window-board");
+    if (!table) return;
+    const snapshots = state.status.window_snapshots || [];
+    const open = snapshots.find((snapshot) => snapshot.window === "open");
+    const close = snapshots.find((snapshot) => snapshot.window === "close");
+    const byItem = new Map();
+    for (const row of open?.items || []) byItem.set(row.item_id, { item: row.item, open: row });
+    for (const row of close?.items || []) byItem.set(row.item_id, { ...(byItem.get(row.item_id) || {}), item: row.item, close: row });
+    const rows = [...byItem.values()].sort((a, b) => String(a.item).localeCompare(String(b.item)));
+    table.innerHTML = rows.map((entry) => {
+      const openValue = entry.open?.close_usd; const closeValue = entry.close?.close_usd;
+      const move = openValue !== "" && closeValue !== "" && openValue !== undefined && closeValue !== undefined && Number(openValue) ? (Number(closeValue) - Number(openValue)) / Number(openValue) * 100 : null;
+      return `<tr><td class="item-cell"><strong>${esc(entry.item)}</strong><small>${esc(entry.open?.item_id || entry.close?.item_id || "")}</small></td><td>$${number(openValue)}</td><td>$${number(closeValue)}</td><td class="${changeClass(move)}">${pct(move)}</td></tr>`;
+    }).join("") || '<tr><td class="empty" colspan="4">No open/close snapshots have been archived yet.</td></tr>';
+    const statuses = $("#window-statuses");
+    if (statuses) statuses.innerHTML = [
+      ["open", open, "8:30 AM CT"],
+      ["close", close, "3:00 PM CT"],
+    ].map(([window, snapshot, label]) => `<div class="window-status ${snapshot ? "captured" : "pending"}"><span>${window} snapshot</span><strong>${snapshot ? "Captured" : "Pending"}</strong><small>${snapshot ? `${integer(snapshot.count)} items · ${label}` : `Expected at ${label}`}</small></div>`).join("");
+    const note = $("#window-board-note"); const pill = $("#window-pair-status");
+    if (note) note.textContent = open && close ? `Both market windows captured for ${state.latestDate}. Values below compare the preserved source responses.` : `Waiting for ${open ? "the close" : "the open and close"} snapshot for ${state.latestDate}.`;
+    if (pill) { pill.textContent = open && close ? "Open + close saved" : `${open ? "1" : "0"}/2 windows`; pill.className = `status-pill ${open && close ? "" : "bad"}`; }
+  }
+
   function renderBreadth(rows) {
     const values = rows.filter((row) => row.change_pct !== "").map((row) => ({ ...row, move: Number(row.change_pct) }));
     const up = values.filter((row) => row.move > 0).length;
@@ -222,6 +247,7 @@
     $("#freshness-health").textContent = `${sourceRows().filter((source) => source.ok).length}/${sourceRows().length || 0} healthy`;
     renderSources();
     renderTickerStrip();
+    renderWindowBoard();
     renderMarketPulse();
     const rows = latestRows();
     renderBreadth(rows);

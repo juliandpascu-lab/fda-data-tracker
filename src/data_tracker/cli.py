@@ -23,9 +23,10 @@ def commit_generated(run_date: str) -> None:
 def run_pipeline(skip_issues: bool = False, skip_commit: bool = False) -> None:
     now = datetime.now(timezone.utc)
     run_date = now.date()
-    source_results = collect(run_date)
+    run_window = os.environ.get("MARKET_WINDOW", "manual")
+    source_results = collect(run_date, window=run_window)
     rows = build_history()
-    status = build_status(now, source_results, rows, os.environ.get("MARKET_WINDOW", "manual"))
+    status = build_status(now, source_results, rows, run_window)
     write_status(status)
     sync_site_data()
     latest_date = max((row["date"] for row in rows), default="")

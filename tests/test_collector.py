@@ -30,3 +30,14 @@ def test_one_failed_source_does_not_stop_collection_or_leave_a_raw_file(tmp_path
     assert failed["ok"] is False
     assert not (tmp_path / "2026-11-24" / "yahoo_finance_chart_q2.json.gz").exists()
     assert len(list((tmp_path / "2026-11-24").glob("*.json.gz"))) == len(ITEMS) - 1
+
+
+def test_open_and_close_snapshots_are_preserved_separately(tmp_path, monkeypatch):
+    monkeypatch.setattr(collector, "fetch_raw", lambda ticker: chart_bytes())
+    run_date = __import__("datetime").date(2026, 11, 24)
+    window_dir = tmp_path.parent / "raw_windows"
+    collector.collect(run_date, tmp_path, "open", window_dir)
+    collector.collect(run_date, tmp_path, "close", window_dir)
+    archive = tmp_path.parent / "raw_windows" / "2026-11-24"
+    assert len(list((archive / "open").glob("*.json.gz"))) == len(ITEMS)
+    assert len(list((archive / "close").glob("*.json.gz"))) == len(ITEMS)

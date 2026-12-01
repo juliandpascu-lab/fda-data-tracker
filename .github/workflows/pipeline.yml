@@ -10,6 +10,16 @@ on:
     - cron: "0 21 * * *"
     - cron: "0 23 * * *"
   workflow_dispatch:
+    inputs:
+      window:
+        description: "Snapshot window to collect for a manual run"
+        required: false
+        default: manual
+        type: choice
+        options:
+          - manual
+          - open
+          - close
 
 permissions:
   contents: write
@@ -28,8 +38,10 @@ jobs:
         id: window
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            requested_window="${{ inputs.window }}"
+            if [ -z "$requested_window" ]; then requested_window="manual"; fi
             echo "run=true" >> "$GITHUB_OUTPUT"
-            echo "window=manual" >> "$GITHUB_OUTPUT"
+            echo "window=$requested_window" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           schedule="${{ github.event.schedule }}"

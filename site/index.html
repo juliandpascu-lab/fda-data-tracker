@@ -7,7 +7,7 @@
   <meta name="description" content="Daily market data tracker for ten stocks, funds, indexes, and crypto items.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=market-terminal-5">
+  <link rel="stylesheet" href="styles.css?v=market-terminal-6">
   <title>Market Ledger · Today</title>
 </head>
 <body>
@@ -27,6 +27,10 @@
     <section class="ticker-band" aria-label="Market ticker">
       <div class="ticker-label"><span class="live-dot"></span> Market watch</div>
       <div class="ticker-track" id="ticker-strip"><span class="ticker-loading">Loading latest quotes…</span></div>
+    </section>
+    <section class="panel windows-panel">
+      <div class="panel-head"><div><h2>Open → close tape</h2><p id="window-board-note">The tracker preserves both same-day market windows.</p></div><span class="status-pill" id="window-pair-status">Checking</span></div>
+      <div class="panel-body"><div class="window-statuses" id="window-statuses"><div class="empty">Loading open and close snapshots…</div></div><div class="table-wrap"><table><thead><tr><th>Item</th><th>Open snapshot</th><th>Close snapshot</th><th>Open → close</th></tr></thead><tbody id="window-board"><tr><td class="empty" colspan="4">Loading window data…</td></tr></tbody></table></div></div>
     </section>
     <section class="stat-grid" aria-label="Tracker summary">
       <article class="stat"><span class="stat-label">Days watched</span><strong class="stat-value" id="days-with-success">—</strong><span class="stat-note">successful collection dates</span></article>
@@ -63,7 +67,7 @@
   </main>
   <footer class="footer">Market Ledger · Data is collected from public Yahoo Finance Chart JSON and rebuilt from the compressed raw archive.</footer>
   <p class="empty" data-error></p>
-  <script src="app.js?v=market-terminal-5" defer></script>
+  <script src="app.js?v=market-terminal-6" defer></script>
   <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("service-worker.js");</script>
 </body>
 </html>

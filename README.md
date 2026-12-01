@@ -44,6 +44,12 @@ data/raw/<UTC-date>/yahoo_finance_chart_<item_id>.json.gz
 One source failure does not stop collection. A failed source writes no raw file
 for that day and is recorded with `ok: false` in `data/status.json`.
 
+Open and close runs also preserve their original responses separately in
+`data/raw_windows/<UTC-date>/<open|close>/`. The required `data/raw/` folder
+continues to hold the latest same-day snapshot used to rebuild the one-row-per-
+item-per-day history. `data/status.json` includes `window_snapshots` so the site
+can compare both windows when both have arrived.
+
 `data/history.csv` is rebuilt only from the dated raw files. Its columns are:
 
 | Column | Meaning | Unit |
@@ -79,6 +85,8 @@ python -m data_tracker.cli build-history
 `days_with_success`, `items`, `new_today`, `gone_today`, and a `sources` list.
 It also records `run_window` (`open`, `close`, or `manual`). Each source entry
 contains `name`, `ok`, and `count`, with an error message when the source fails.
+When available, `window_snapshots` contains the preserved open and close rows
+for the latest date.
 
 ## Pipeline and schedule
 
@@ -130,6 +138,7 @@ rerun counts as one successful date.
 | `data/status.json` | Fixed-path latest-run summary. |
 | `data/raw/.gitkeep` | Keeps the raw-data root in Git. |
 | `data/raw/<date>/*.json.gz` | Compressed original source responses. |
+| `data/raw_windows/<date>/<window>/*.json.gz` | Preserved open and close source responses. |
 | `src/data_tracker/config.py` | Ten items, tickers, categories, and source keys. |
 | `src/data_tracker/schema.py` | Fixed paths and history columns. |
 | `src/data_tracker/collector.py` | Public JSON collection and failure isolation. |

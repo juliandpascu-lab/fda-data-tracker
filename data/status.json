@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-11-28T21:11:13.813127Z",
+  "run_time": "2026-12-01T14:56:46.384383Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 3,
+  "days_with_success": 4,
   "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "close",
+  "run_window": "manual",
   "sources": [
     {
       "name": "yahoo_finance_chart_sp500",

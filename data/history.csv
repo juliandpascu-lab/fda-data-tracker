@@ -39,13 +39,13 @@ date,item_id,item,source,category,close_usd,change_pct,volume
 2026-12-01,q2,Q2 Holdings,yahoo_finance_chart,Stock,68.300003,-0.942703,35108.0
 2026-12-01,sp500,S&P 500,yahoo_finance_chart,Index,7383.97998,0.534397,480627127.0
 2026-12-01,vanguard_morningstar,Vanguard Morningstar Total Stock Market Index Fund,yahoo_finance_chart,Fund,175.899994,0.646558,0.0
-2026-12-02,apple,Apple,yahoo_finance_chart,Stock,351.190002,-0.793785,38396200.0
-2026-12-02,bitcoin,Bitcoin,yahoo_finance_chart,Crypto,60046.519531,0.712724,26045685760.0
-2026-12-02,ethereum,Ethereum,yahoo_finance_chart,Crypto,1682.150024,1.233528,8963920896.0
+2026-12-02,apple,Apple,yahoo_finance_chart,Stock,351.86499,0.1922,7713459.0
+2026-12-02,bitcoin,Bitcoin,yahoo_finance_chart,Crypto,59568.03125,-0.089818,24054448128.0
+2026-12-02,ethereum,Ethereum,yahoo_finance_chart,Crypto,1665.410034,0.226098,8387294720.0
 2026-12-02,hartford_schroders,Hartford Schroders International Stock Fund Class A,yahoo_finance_chart,Fund,23.370001,0.128538,0.0
-2026-12-02,jpmorgan,JPMorgan Chase,yahoo_finance_chart,Stock,324.109985,0.558465,5733900.0
-2026-12-02,nvidia,NVIDIA,yahoo_finance_chart,Stock,156.669998,2.700751,231589900.0
-2026-12-02,palantir,Palantir,yahoo_finance_chart,Stock,180.550003,7.221334,27128800.0
-2026-12-02,q2,Q2 Holdings,yahoo_finance_chart,Stock,68.559998,-0.565626,679400.0
-2026-12-02,sp500,S&P 500,yahoo_finance_chart,Index,7404.200195,0.809699,5674420000.0
+2026-12-02,jpmorgan,JPMorgan Chase,yahoo_finance_chart,Stock,326.920013,0.866998,1432510.0
+2026-12-02,nvidia,NVIDIA,yahoo_finance_chart,Stock,151.399704,-3.363946,96797219.0
+2026-12-02,palantir,Palantir,yahoo_finance_chart,Stock,181.639999,0.603709,6416008.0
+2026-12-02,q2,Q2 Holdings,yahoo_finance_chart,Stock,69.620003,1.546099,229581.0
+2026-12-02,sp500,S&P 500,yahoo_finance_chart,Index,7404.910156,0.009589,913756799.0
 2026-12-02,vanguard_morningstar,Vanguard Morningstar Total Stock Market Index Fund,yahoo_finance_chart,Fund,177.339996,0.818648,0.0

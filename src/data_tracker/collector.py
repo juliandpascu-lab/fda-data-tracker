@@ -23,10 +23,11 @@ def fetch_raw(ticker: str, timeout: int = 30) -> bytes:
     return body
 
 
-def collect(run_date: date, raw_dir: Path = RAW_DIR, window: str = "manual", window_dir: Path = RAW_WINDOWS_DIR) -> list[dict[str, object]]:
+def collect(run_date: date, raw_dir: Path = RAW_DIR, window: str = "manual", window_dir: Path | None = None) -> list[dict[str, object]]:
     day_dir = raw_dir / run_date.isoformat()
     day_dir.mkdir(parents=True, exist_ok=True)
-    window_day_dir = window_dir / run_date.isoformat() / window
+    archive_root = window_dir if window_dir is not None else (RAW_WINDOWS_DIR if raw_dir == RAW_DIR else raw_dir.parent / "raw_windows")
+    window_day_dir = archive_root / run_date.isoformat() / window
     window_day_dir.mkdir(parents=True, exist_ok=True)
     results: list[dict[str, object]] = []
     for item in ITEMS:

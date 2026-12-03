@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-03T16:44:17.894697Z",
+  "run_time": "2026-12-03T18:49:59.329714Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 6,
+  "days_with_success": 10,
   "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "open",
+  "run_window": "backfill",
   "window_snapshots": [
     {
       "window": "open",

@@ -2,6 +2,7 @@ import gzip
 
 from data_tracker import collector
 from data_tracker.config import ITEMS, source_key
+from data_tracker.backfill import backfill_dates
 
 from conftest import chart_bytes
 
@@ -41,3 +42,10 @@ def test_open_and_close_snapshots_are_preserved_separately(tmp_path, monkeypatch
     archive = tmp_path.parent / "raw_windows" / "2026-11-24"
     assert len(list((archive / "open").glob("*.json.gz"))) == len(ITEMS)
     assert len(list((archive / "close").glob("*.json.gz"))) == len(ITEMS)
+
+
+def test_backfill_writes_missing_dates_from_historical_responses(tmp_path, monkeypatch):
+    monkeypatch.setattr("data_tracker.backfill.fetch_historical_raw", lambda ticker, target_date: chart_bytes())
+    written = backfill_dates([__import__("datetime").date(2026, 11, 26)], tmp_path)
+    assert written == len(ITEMS)
+    assert len(list((tmp_path / "2026-11-26").glob("*.json.gz"))) == len(ITEMS)

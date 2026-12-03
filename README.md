@@ -142,6 +142,7 @@ rerun counts as one successful date.
 | `src/data_tracker/config.py` | Ten items, tickers, categories, and source keys. |
 | `src/data_tracker/schema.py` | Fixed paths and history columns. |
 | `src/data_tracker/collector.py` | Public JSON collection and failure isolation. |
+| `src/data_tracker/backfill.py` | Historical source retrieval for missed dates. |
 | `src/data_tracker/normalize.py` | Converts chart JSON to common history columns. |
 | `src/data_tracker/history.py` | Rebuilds history from raw files only. |
 | `src/data_tracker/status.py` | Computes and writes the status summary. |
@@ -170,4 +171,5 @@ rerun counts as one successful date.
 python -m pip install -e ".[dev]"
 python -m pytest
 python -m data_tracker.cli run --skip-issues --skip-commit
+python -m data_tracker.cli backfill 2026-11-26 2026-11-27
 ```

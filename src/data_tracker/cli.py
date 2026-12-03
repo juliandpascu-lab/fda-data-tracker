@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import subprocess
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 from .collector import collect
+from .backfill import backfill_dates
 from .history import build_history, build_rows
 from .issues import sync_issue
 from .schema import HISTORY_PATH, STATUS_PATH
@@ -45,9 +47,20 @@ def main() -> None:
     run_parser.add_argument("--skip-issues", action="store_true")
     run_parser.add_argument("--skip-commit", action="store_true")
     subparsers.add_parser("build-history")
+    backfill_parser = subparsers.add_parser("backfill")
+    backfill_parser.add_argument("dates", nargs="+", help="UTC dates to add, formatted YYYY-MM-DD")
     args = parser.parse_args()
     if args.command == "run":
         run_pipeline(args.skip_issues, args.skip_commit)
+    elif args.command == "backfill":
+        dates = [date.fromisoformat(value) for value in args.dates]
+        written = backfill_dates(dates)
+        rows = build_history()
+        previous_status = json.loads(STATUS_PATH.read_text(encoding="utf-8")) if STATUS_PATH.exists() else {}
+        status = build_status(datetime.now(timezone.utc), previous_status.get("sources", []), rows, "backfill")
+        write_status(status)
+        sync_site_data()
+        print(f"backfilled_files={written} rows={len(rows)} status={STATUS_PATH}")
     else:
         rows = build_history()
         print(f"rebuilt {len(rows)} history rows from raw files")

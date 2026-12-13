@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-12T12:09:50.215881Z",
+  "run_time": "2026-12-13T05:41:20.086130Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 19,
+  "days_with_success": 20,
   "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "close",
+  "run_window": "open",
   "window_snapshots": [
     {
       "window": "open",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "count": 10,
       "items": [
         {
@@ -26,115 +26,18 @@
           "item": "Bitcoin",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 47550.980469,
-          "change_pct": 1.322244,
-          "volume": 24068376576.0
+          "close_usd": 48439.988281,
+          "change_pct": 3.216554,
+          "volume": 14946511872.0
         },
         {
           "item_id": "ethereum",
           "item": "Ethereum",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 1460.819946,
-          "change_pct": 0.841668,
-          "volume": 7301444096.0
-        },
-        {
-          "item_id": "hartford_schroders",
-          "item": "Hartford Schroders International Stock Fund Class A",
-          "source": "yahoo_finance_chart",
-          "category": "Fund",
-          "close_usd": 20.67,
-          "change_pct": -8.620693,
-          "volume": 0.0
-        },
-        {
-          "item_id": "jpmorgan",
-          "item": "JPMorgan Chase",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 302.899994,
-          "change_pct": -0.092354,
-          "volume": 7986900.0
-        },
-        {
-          "item_id": "nvidia",
-          "item": "NVIDIA",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 127.529999,
-          "change_pct": 1.560882,
-          "volume": 272607300.0
-        },
-        {
-          "item_id": "palantir",
-          "item": "Palantir",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 179.830002,
-          "change_pct": -0.574995,
-          "volume": 18616200.0
-        },
-        {
-          "item_id": "q2",
-          "item": "Q2 Holdings",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 58.18,
-          "change_pct": -1.506686,
-          "volume": 1494700.0
-        },
-        {
-          "item_id": "sp500",
-          "item": "S&P 500",
-          "source": "yahoo_finance_chart",
-          "category": "Index",
-          "close_usd": 7066.169922,
-          "change_pct": 0.278151,
-          "volume": 6409710000.0
-        },
-        {
-          "item_id": "vanguard_morningstar",
-          "item": "Vanguard Morningstar Total Stock Market Index Fund",
-          "source": "yahoo_finance_chart",
-          "category": "Fund",
-          "close_usd": 169.580002,
-          "change_pct": 0.248285,
-          "volume": 0.0
-        }
-      ]
-    },
-    {
-      "window": "close",
-      "date": "2026-12-12",
-      "count": 10,
-      "items": [
-        {
-          "item_id": "apple",
-          "item": "Apple",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 338.649994,
-          "change_pct": -0.814222,
-          "volume": 41301200.0
-        },
-        {
-          "item_id": "bitcoin",
-          "item": "Bitcoin",
-          "source": "yahoo_finance_chart",
-          "category": "Crypto",
-          "close_usd": 47643.5,
-          "change_pct": 1.519386,
-          "volume": 22003765248.0
-        },
-        {
-          "item_id": "ethereum",
-          "item": "Ethereum",
-          "source": "yahoo_finance_chart",
-          "category": "Crypto",
-          "close_usd": 1463.800049,
-          "change_pct": 1.047387,
-          "volume": 6736466944.0
+          "close_usd": 1486.439941,
+          "change_pct": 2.610238,
+          "volume": 4972267520.0
         },
         {
           "item_id": "hartford_schroders",

@@ -200,8 +200,8 @@ date,item_id,item,source,category,close_usd,change_pct,volume
 2026-12-13,sp500,S&P 500,yahoo_finance_chart,Index,7066.169922,0.278151,6409710000.0
 2026-12-13,vanguard_morningstar,Vanguard Morningstar Total Stock Market Index Fund,yahoo_finance_chart,Fund,169.580002,0.248285,0.0
 2026-12-14,apple,Apple,yahoo_finance_chart,Stock,338.649994,-0.814222,41301200.0
-2026-12-14,bitcoin,Bitcoin,yahoo_finance_chart,Crypto,47261.109375,-0.716257,16882127872.0
-2026-12-14,ethereum,Ethereum,yahoo_finance_chart,Crypto,1472.790039,1.03475,7814528512.0
+2026-12-14,bitcoin,Bitcoin,yahoo_finance_chart,Crypto,46978.21875,-1.276757,17235488768.0
+2026-12-14,ethereum,Ethereum,yahoo_finance_chart,Crypto,1468.150024,-0.093742,7474509824.0
 2026-12-14,hartford_schroders,Hartford Schroders International Stock Fund Class A,yahoo_finance_chart,Fund,20.67,-8.620693,0.0
 2026-12-14,jpmorgan,JPMorgan Chase,yahoo_finance_chart,Stock,302.899994,-0.092354,7986900.0
 2026-12-14,nvidia,NVIDIA,yahoo_finance_chart,Stock,127.529999,1.560882,272607300.0

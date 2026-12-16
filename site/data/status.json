@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-15T16:25:11.402810Z",
+  "run_time": "2026-12-16T07:05:05.362955Z",
   "first_run_date": "2026-11-24",
   "days_with_success": 22,
-  "items": 0,
+  "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "close",
+  "run_window": "open",
   "window_snapshots": [
     {
       "window": "open",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "count": 10,
       "items": [
         {
@@ -19,25 +19,25 @@
           "category": "Stock",
           "close_usd": 332.670013,
           "change_pct": -1.765829,
-          "volume": 46720200.0
+          "volume": 46795800.0
         },
         {
           "item_id": "bitcoin",
           "item": "Bitcoin",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 45468.890625,
-          "change_pct": -0.498395,
-          "volume": 32429756416.0
+          "close_usd": 44171.820312,
+          "change_pct": -0.141461,
+          "volume": 30673276928.0
         },
         {
           "item_id": "ethereum",
           "item": "Ethereum",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 1386.890015,
-          "change_pct": 0.249614,
-          "volume": 10645665792.0
+          "close_usd": 1387.849976,
+          "change_pct": 0.599085,
+          "volume": 9879006208.0
         },
         {
           "item_id": "hartford_schroders",
@@ -55,7 +55,7 @@
           "category": "Stock",
           "close_usd": 294.089996,
           "change_pct": -2.90855,
-          "volume": 13948700.0
+          "volume": 13993300.0
         },
         {
           "item_id": "nvidia",
@@ -64,7 +64,7 @@
           "category": "Stock",
           "close_usd": 123.620003,
           "change_pct": -3.065942,
-          "volume": 211739500.0
+          "volume": 213261600.0
         },
         {
           "item_id": "palantir",
@@ -73,7 +73,7 @@
           "category": "Stock",
           "close_usd": 175.889999,
           "change_pct": -2.190959,
-          "volume": 16872600.0
+          "volume": 16933300.0
         },
         {
           "item_id": "q2",
@@ -108,63 +108,53 @@
   "sources": [
     {
       "name": "yahoo_finance_chart_sp500",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_nvidia",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_palantir",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_q2",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_bitcoin",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_ethereum",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_vanguard_morningstar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_hartford_schroders",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_apple",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_jpmorgan",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     }
   ]
 }

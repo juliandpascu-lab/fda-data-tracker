@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-16T09:23:48.316188Z",
+  "run_time": "2026-12-16T10:05:25.381879Z",
   "first_run_date": "2026-11-24",
   "days_with_success": 22,
   "items": 10,
@@ -123,18 +123,18 @@
           "item": "Bitcoin",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 43675.980469,
-          "change_pct": -1.262398,
-          "volume": 29628456960.0
+          "close_usd": 43742.21875,
+          "change_pct": -1.112654,
+          "volume": 30890610688.0
         },
         {
           "item_id": "ethereum",
           "item": "Ethereum",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 1360.530029,
-          "change_pct": -1.381216,
-          "volume": 9557911552.0
+          "close_usd": 1365.089966,
+          "change_pct": -1.050687,
+          "volume": 9689622528.0
         },
         {
           "item_id": "hartford_schroders",

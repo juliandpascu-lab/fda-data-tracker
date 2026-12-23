@@ -1,112 +1,15 @@
 {
-  "run_time": "2026-12-22T20:28:39.692552Z",
+  "run_time": "2026-12-23T00:54:10.556574Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 28,
+  "days_with_success": 29,
   "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "open",
+  "run_window": "close",
   "window_snapshots": [
     {
-      "window": "open",
-      "date": "2026-12-22",
-      "count": 10,
-      "items": [
-        {
-          "item_id": "apple",
-          "item": "Apple",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 341.779999,
-          "change_pct": -0.067253,
-          "volume": 19007978.0
-        },
-        {
-          "item_id": "bitcoin",
-          "item": "Bitcoin",
-          "source": "yahoo_finance_chart",
-          "category": "Crypto",
-          "close_usd": 46276.21875,
-          "change_pct": 2.871886,
-          "volume": 21944303616.0
-        },
-        {
-          "item_id": "ethereum",
-          "item": "Ethereum",
-          "source": "yahoo_finance_chart",
-          "category": "Crypto",
-          "close_usd": 1501.959961,
-          "change_pct": 1.096204,
-          "volume": 8633607168.0
-        },
-        {
-          "item_id": "hartford_schroders",
-          "item": "Hartford Schroders International Stock Fund Class A",
-          "source": "yahoo_finance_chart",
-          "category": "Fund",
-          "close_usd": 20.889999,
-          "change_pct": 1.064341,
-          "volume": 0.0
-        },
-        {
-          "item_id": "jpmorgan",
-          "item": "JPMorgan Chase",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 307.170013,
-          "change_pct": 0.405328,
-          "volume": 3139314.0
-        },
-        {
-          "item_id": "nvidia",
-          "item": "NVIDIA",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 135.074997,
-          "change_pct": -4.500145,
-          "volume": 157044445.0
-        },
-        {
-          "item_id": "palantir",
-          "item": "Palantir",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 204.589996,
-          "change_pct": -1.183345,
-          "volume": 11873936.0
-        },
-        {
-          "item_id": "q2",
-          "item": "Q2 Holdings",
-          "source": "yahoo_finance_chart",
-          "category": "Stock",
-          "close_usd": 60.48,
-          "change_pct": 2.525848,
-          "volume": 360547.0
-        },
-        {
-          "item_id": "sp500",
-          "item": "S&P 500",
-          "source": "yahoo_finance_chart",
-          "category": "Index",
-          "close_usd": 7308.02002,
-          "change_pct": -0.559794,
-          "volume": 1566007000.0
-        },
-        {
-          "item_id": "vanguard_morningstar",
-          "item": "Vanguard Morningstar Total Stock Market Index Fund",
-          "source": "yahoo_finance_chart",
-          "category": "Fund",
-          "close_usd": 176.190002,
-          "change_pct": 0.633996,
-          "volume": 0.0
-        }
-      ]
-    },
-    {
       "window": "close",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "count": 10,
       "items": [
         {
@@ -114,27 +17,27 @@
           "item": "Apple",
           "source": "yahoo_finance_chart",
           "category": "Stock",
-          "close_usd": 342.01001,
-          "change_pct": 1.25829,
-          "volume": 38697300.0
+          "close_usd": 341.540009,
+          "change_pct": -0.137423,
+          "volume": 32482204.0
         },
         {
           "item_id": "bitcoin",
           "item": "Bitcoin",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 45681.210938,
-          "change_pct": -1.562539,
-          "volume": 21751500800.0
+          "close_usd": 47419.921875,
+          "change_pct": 5.414334,
+          "volume": 31772884992.0
         },
         {
           "item_id": "ethereum",
           "item": "Ethereum",
           "source": "yahoo_finance_chart",
           "category": "Crypto",
-          "close_usd": 1505.300049,
-          "change_pct": -2.263238,
-          "volume": 8082398208.0
+          "close_usd": 1526.420044,
+          "change_pct": 2.7426,
+          "volume": 11588580352.0
         },
         {
           "item_id": "hartford_schroders",
@@ -150,36 +53,36 @@
           "item": "JPMorgan Chase",
           "source": "yahoo_finance_chart",
           "category": "Stock",
-          "close_usd": 305.929993,
-          "change_pct": 0.558782,
-          "volume": 9125500.0
+          "close_usd": 307.5,
+          "change_pct": 0.513192,
+          "volume": 10755332.0
         },
         {
           "item_id": "nvidia",
           "item": "NVIDIA",
           "source": "yahoo_finance_chart",
           "category": "Stock",
-          "close_usd": 141.440002,
-          "change_pct": 0.155786,
-          "volume": 235451500.0
+          "close_usd": 134.929993,
+          "change_pct": -4.602665,
+          "volume": 203071043.0
         },
         {
           "item_id": "palantir",
           "item": "Palantir",
           "source": "yahoo_finance_chart",
           "category": "Stock",
-          "close_usd": 207.039993,
-          "change_pct": 1.36101,
-          "volume": 21190900.0
+          "close_usd": 205.75,
+          "change_pct": -0.623065,
+          "volume": 17981165.0
         },
         {
           "item_id": "q2",
           "item": "Q2 Holdings",
           "source": "yahoo_finance_chart",
           "category": "Stock",
-          "close_usd": 58.990002,
-          "change_pct": -0.723656,
-          "volume": 1122000.0
+          "close_usd": 60.52,
+          "change_pct": 2.593658,
+          "volume": 713078.0
         },
         {
           "item_id": "sp500",
@@ -188,7 +91,7 @@
           "category": "Index",
           "close_usd": 7349.160156,
           "change_pct": 0.655087,
-          "volume": 2973489000.0
+          "volume": 5255780000.0
         },
         {
           "item_id": "vanguard_morningstar",

@@ -1,72 +1,160 @@
 {
-  "run_time": "2026-12-29T04:34:04.626458Z",
+  "run_time": "2026-12-29T21:25:03.293522Z",
   "first_run_date": "2026-11-24",
   "days_with_success": 35,
-  "items": 0,
+  "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "close",
-  "window_snapshots": [],
+  "run_window": "open",
+  "window_snapshots": [
+    {
+      "window": "open",
+      "date": "2026-12-29",
+      "count": 10,
+      "items": [
+        {
+          "item_id": "apple",
+          "item": "Apple",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 343.399994,
+          "change_pct": -0.104729,
+          "volume": 20536780.0
+        },
+        {
+          "item_id": "bitcoin",
+          "item": "Bitcoin",
+          "source": "yahoo_finance_chart",
+          "category": "Crypto",
+          "close_usd": 47955.800781,
+          "change_pct": -2.061125,
+          "volume": 19792668672.0
+        },
+        {
+          "item_id": "ethereum",
+          "item": "Ethereum",
+          "source": "yahoo_finance_chart",
+          "category": "Crypto",
+          "close_usd": 1535.109985,
+          "change_pct": -2.401927,
+          "volume": 6793890304.0
+        },
+        {
+          "item_id": "hartford_schroders",
+          "item": "Hartford Schroders International Stock Fund Class A",
+          "source": "yahoo_finance_chart",
+          "category": "Fund",
+          "close_usd": 21.030001,
+          "change_pct": -0.095005,
+          "volume": 0.0
+        },
+        {
+          "item_id": "jpmorgan",
+          "item": "JPMorgan Chase",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 311.190002,
+          "change_pct": -0.073859,
+          "volume": 4451622.0
+        },
+        {
+          "item_id": "nvidia",
+          "item": "NVIDIA",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 140.110001,
+          "change_pct": -1.226652,
+          "volume": 133031527.0
+        },
+        {
+          "item_id": "palantir",
+          "item": "Palantir",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 208.529999,
+          "change_pct": 0.826802,
+          "volume": 11250996.0
+        },
+        {
+          "item_id": "q2",
+          "item": "Q2 Holdings",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 59.880001,
+          "change_pct": -2.156862,
+          "volume": 498765.0
+        },
+        {
+          "item_id": "sp500",
+          "item": "S&P 500",
+          "source": "yahoo_finance_chart",
+          "category": "Index",
+          "close_usd": 7393.399902,
+          "change_pct": -0.344661,
+          "volume": 1819619000.0
+        },
+        {
+          "item_id": "vanguard_morningstar",
+          "item": "Vanguard Morningstar Total Stock Market Index Fund",
+          "source": "yahoo_finance_chart",
+          "category": "Fund",
+          "close_usd": 177.199997,
+          "change_pct": -0.180266,
+          "volume": 0.0
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "name": "yahoo_finance_chart_sp500",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_nvidia",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_palantir",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_q2",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_bitcoin",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_ethereum",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_vanguard_morningstar",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_hartford_schroders",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_apple",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     },
     {
       "name": "yahoo_finance_chart_jpmorgan",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1
     }
   ]
 }

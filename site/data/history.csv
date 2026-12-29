@@ -339,3 +339,13 @@ date,item_id,item,source,category,close_usd,change_pct,volume
 2026-12-28,q2,Q2 Holdings,yahoo_finance_chart,Stock,61.200001,-0.048994,451026.0
 2026-12-28,sp500,S&P 500,yahoo_finance_chart,Index,7418.970215,-0.160948,1866570000.0
 2026-12-28,vanguard_morningstar,Vanguard Morningstar Total Stock Market Index Fund,yahoo_finance_chart,Fund,177.520004,0.703429,0.0
+2026-12-29,apple,Apple,yahoo_finance_chart,Stock,343.399994,-0.104729,20536780.0
+2026-12-29,bitcoin,Bitcoin,yahoo_finance_chart,Crypto,47955.800781,-2.061125,19792668672.0
+2026-12-29,ethereum,Ethereum,yahoo_finance_chart,Crypto,1535.109985,-2.401927,6793890304.0
+2026-12-29,hartford_schroders,Hartford Schroders International Stock Fund Class A,yahoo_finance_chart,Fund,21.030001,-0.095005,0.0
+2026-12-29,jpmorgan,JPMorgan Chase,yahoo_finance_chart,Stock,311.190002,-0.073859,4451622.0
+2026-12-29,nvidia,NVIDIA,yahoo_finance_chart,Stock,140.110001,-1.226652,133031527.0
+2026-12-29,palantir,Palantir,yahoo_finance_chart,Stock,208.529999,0.826802,11250996.0
+2026-12-29,q2,Q2 Holdings,yahoo_finance_chart,Stock,59.880001,-2.156862,498765.0
+2026-12-29,sp500,S&P 500,yahoo_finance_chart,Index,7393.399902,-0.344661,1819619000.0
+2026-12-29,vanguard_morningstar,Vanguard Morningstar Total Stock Market Index Fund,yahoo_finance_chart,Fund,177.199997,-0.180266,0.0

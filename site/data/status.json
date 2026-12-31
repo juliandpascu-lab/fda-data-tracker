@@ -1,12 +1,109 @@
 {
-  "run_time": "2026-12-31T03:25:45.644906Z",
+  "run_time": "2026-12-31T20:58:42.120827Z",
   "first_run_date": "2026-11-24",
   "days_with_success": 37,
   "items": 10,
   "new_today": 0,
   "gone_today": 0,
-  "run_window": "close",
+  "run_window": "open",
   "window_snapshots": [
+    {
+      "window": "open",
+      "date": "2026-12-31",
+      "count": 10,
+      "items": [
+        {
+          "item_id": "apple",
+          "item": "Apple",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 337.079987,
+          "change_pct": -0.852999,
+          "volume": 15150799.0
+        },
+        {
+          "item_id": "bitcoin",
+          "item": "Bitcoin",
+          "source": "yahoo_finance_chart",
+          "category": "Crypto",
+          "close_usd": 49186.328125,
+          "change_pct": -1.505611,
+          "volume": 31175288832.0
+        },
+        {
+          "item_id": "ethereum",
+          "item": "Ethereum",
+          "source": "yahoo_finance_chart",
+          "category": "Crypto",
+          "close_usd": 1584.209961,
+          "change_pct": -0.64889,
+          "volume": 10286597120.0
+        },
+        {
+          "item_id": "hartford_schroders",
+          "item": "Hartford Schroders International Stock Fund Class A",
+          "source": "yahoo_finance_chart",
+          "category": "Fund",
+          "close_usd": 20.73,
+          "change_pct": -0.288607,
+          "volume": 0.0
+        },
+        {
+          "item_id": "jpmorgan",
+          "item": "JPMorgan Chase",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 305.679993,
+          "change_pct": -0.824089,
+          "volume": 2668092.0
+        },
+        {
+          "item_id": "nvidia",
+          "item": "NVIDIA",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 134.904999,
+          "change_pct": -1.291431,
+          "volume": 115278083.0
+        },
+        {
+          "item_id": "palantir",
+          "item": "Palantir",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 210.529999,
+          "change_pct": -1.122487,
+          "volume": 11677591.0
+        },
+        {
+          "item_id": "q2",
+          "item": "Q2 Holdings",
+          "source": "yahoo_finance_chart",
+          "category": "Stock",
+          "close_usd": 60.07,
+          "change_pct": 0.233605,
+          "volume": 219431.0
+        },
+        {
+          "item_id": "sp500",
+          "item": "S&P 500",
+          "source": "yahoo_finance_chart",
+          "category": "Index",
+          "close_usd": 7263.759766,
+          "change_pct": -0.92315,
+          "volume": 1414750000.0
+        },
+        {
+          "item_id": "vanguard_morningstar",
+          "item": "Vanguard Morningstar Total Stock Market Index Fund",
+          "source": "yahoo_finance_chart",
+          "category": "Fund",
+          "close_usd": 175.100006,
+          "change_pct": -0.843757,
+          "volume": 0.0
+        }
+      ]
+    },
     {
       "window": "close",
       "date": "2026-12-31",
